@@ -1,0 +1,9 @@
+PROWESS HACKATHON - MODEL SCORES
+==================================================
+
+TEST SET PERFORMANCE:
+ACCURACY        : 0.9982
+PRECISION       : 0.8039
+RECALL          : 0.6406
+F1_SCORE        : 0.7130
+AUC_ROC         : 0.7808
